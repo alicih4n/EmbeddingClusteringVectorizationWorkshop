@@ -1,0 +1,6 @@
+*
+!*/
+!*.ipynb
+!README.md
+!requirements.txt
+!.gitignore
